@@ -1,0 +1,1 @@
+# skrypty_vscode
